@@ -1,0 +1,27 @@
+#######################################
+# Syntax Coloring Map
+#######################################
+#######################################
+# # Datatypes (KEYWORD1)
+#######################################
+FlprogHardwarePwmPin	KEYWORD1
+FLProgPwmHardwareTimerTickEvent	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+pwmWrite	KEYWORD2
+setMaxPwmValue	KEYWORD2
+tick	KEYWORD2
+initFlprogHardwarePwmTimer	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+FLPROG_PWM_TIMER_CORE_SELECTED	LITERAL1
+RT_HW_CORE_AVR	LITERAL1
+RT_HW_CORE_ESP32	LITERAL1
+RT_HW_CORE_ESP8266	LITERAL1
+RT_HW_CORE_RP2040	LITERAL1
+RT_HW_CORE_STM32	LITERAL1
+__GNUC__	LITERAL1
